@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Excelwork Group mark">
+  <path fill="#0B1B34" d="M32 3l25 14.5v29L32 61 7 46.5v-29z"/>
+  <rect x="18" y="36" width="7" height="12" rx="1.5" fill="#FFFFFF"/>
+  <rect x="28.5" y="28" width="7" height="20" rx="1.5" fill="#FFFFFF"/>
+  <rect x="39" y="20" width="7" height="28" rx="1.5" fill="#F5A524"/>
+  <circle cx="22" cy="24" r="4.5" fill="#F5A524"/>
+</svg>

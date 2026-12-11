@@ -1,0 +1,38 @@
+# Production-style run:   docker compose up -d --build
+# With HTTPS (Caddy):     set DOMAIN in .env, then  docker compose --profile https up -d --build
+services:
+  app:
+    build: .
+    image: excelwork-group:latest
+    restart: unless-stopped
+    env_file: server/.env
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      DB_PATH: /app/server/data/excelwork.db
+    ports:
+      - "${APP_PORT:-4000}:4000"
+    volumes:
+      - excelwork-data:/app/server/data
+      - excelwork-uploads:/app/server/uploads
+
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on: [app]
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  excelwork-data:
+  excelwork-uploads:
+  caddy-data:
+  caddy-config:

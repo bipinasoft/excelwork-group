@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Excelwork Group mark">
+  <g fill="#F5A524">
+    <g id="ray"><rect x="29.5" y="1.5" width="5" height="9" rx="2.5"/></g>
+    <use href="#ray" transform="rotate(45 32 32)"/><use href="#ray" transform="rotate(90 32 32)"/><use href="#ray" transform="rotate(135 32 32)"/>
+    <use href="#ray" transform="rotate(180 32 32)"/><use href="#ray" transform="rotate(225 32 32)"/><use href="#ray" transform="rotate(270 32 32)"/><use href="#ray" transform="rotate(315 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="19" fill="#0B1B34" stroke="#F5A524" stroke-width="2.5"/>
+  <path fill="#FFFFFF" d="M21 20.5h17v5h-11.5v4h7.5v5h-7.5v4H38v5H21z"/>
+  <path fill="#F5A524" d="M42.2 22.5 35.4 34h4.3l-2.6 9.5 8-13.2h-4.4l3-7.8z"/>
+</svg>
