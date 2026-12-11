@@ -30,7 +30,7 @@ export default function Hero({ slides = [], variant = 'corporate', interval = 70
               <video className="hero__media" src={s.media_url} poster={s.poster_url || undefined} autoPlay muted loop playsInline preload={idx === i ? 'auto' : 'none'} />
             ) : <img className="hero__media" src={s.poster_url} alt="" />
           ) : (
-            <img className="hero__media kenburns" src={s.media_url} alt="" loading={idx === 0 ? 'eager' : 'lazy'} fetchpriority={idx === 0 ? 'high' : 'auto'} />
+            <img className="hero__media kenburns" src={s.media_url} alt="" loading={idx === 0 ? 'eager' : 'lazy'} fetchPriority={idx === 0 ? 'high' : 'auto'} />
           )}
           <div className="hero__shade" />
           <div className="container hero__content">

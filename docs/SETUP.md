@@ -88,3 +88,4 @@ None.
 ## Changelog
 - 0.1 (2026-12-11): First draft, written alongside the v0.1 build.
 - 0.2 (2026-12-11): Added About (/about), Services (/services) and Our Work (/our-work) pages, each with its own hero slides, sections, counters and admin control.
+- 0.3 (2026-12-11): `npm run setup` now installs from inside `server/` and `client/`; `npm --prefix <dir> install` on Windows added the root project as a dependency.
